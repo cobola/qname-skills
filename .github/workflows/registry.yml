@@ -1,0 +1,31 @@
+name: Publish Qname public MCP
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  publish:
+    if: github.repository == 'cobola/qname-skills' && (github.event_name == 'release' || github.ref == 'refs/heads/main')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@93cb6efe18208431cddfb8368fd83d5badbf9bfd
+        with:
+          persist-credentials: false
+      - name: Validate release and read-only service
+        run: |
+          set -euo pipefail
+          if [[ $GITHUB_EVENT_NAME == release ]]; then test "v$(jq -r .version server.json)" = "$GITHUB_REF_NAME"; fi
+          node .github/probe.mjs
+      - name: Publish with short-lived GitHub OIDC
+        run: |
+          set -euo pipefail
+          curl --proto '=https' -fsSL --max-time 60 https://github.com/modelcontextprotocol/registry/releases/download/v1.8.59/mcp-publisher_linux_amd64.tar.gz -o publisher.tar.gz
+          echo 'e0ba114f5b674f9284de511a88103fbd9a3ec0020c036638ac755adca86e9808  publisher.tar.gz' | sha256sum --check
+          tar xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher validate
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish

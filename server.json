@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.cobola/qname-domains",
+  "title": "Qname Domain Tools",
+  "description": "Generate .com ideas, rank supplied names and check availability, prices or registration data.",
+  "version": "1.0.0",
+  "websiteUrl": "https://qname.com/mcp?utm_source=mcp",
+  "remotes": [
+    { "type": "streamable-http", "url": "https://qname.com/mcp/public" }
+  ]
+}

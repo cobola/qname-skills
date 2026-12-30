@@ -1,0 +1,8 @@
+domain,classification
+Example.com,practice
+example.com,duplicate
+example.net,other suffix
+abc-123.com,hyphen
+example.org,other suffix
+examine.com,practice
+not a domain,invalid
