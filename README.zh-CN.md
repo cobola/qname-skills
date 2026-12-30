@@ -29,7 +29,7 @@ cp -R skills/domain-finder .agents/skills/
 | [domain-whois](skills/domain-whois/SKILL.md) | 注册商是谁？到期日字段缺失意味着什么？ |
 | [domain-monitor](skills/domain-monitor/SKILL.md) | 两次记录有何不同？也可管理已连接账户的关注列表。 |
 | [domain-appraisal](skills/domain-appraisal/SKILL.md) | 哪个名字更适合产品？比较品牌质量，不估算成交价。 |
-| [ai-website-builder](skills/ai-website-builder/SKILL.md) | 如何把业务介绍变成站点结构和逐页文案？ |
+| [ai-website-builder](skills/ai-website-builder/SKILL.md) | 如何把业务介绍变成可本地预览的官网？随附 Python 3 脚本生成 3 套模板，再按需发布。 |
 | [landing-page-builder](skills/landing-page-builder/SKILL.md) | 如何让一个页面围绕一个行动目标展开？ |
 | [portfolio-builder](skills/portfolio-builder/SKILL.md) | 哪些项目值得展示？如何说明自己的贡献与依据？ |
 | [website-seo-audit](skills/website-seo-audit/SKILL.md) | 对获准检查的 HTML、浏览器页面或站点草稿，先修什么、如何验收？ |

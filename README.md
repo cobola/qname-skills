@@ -25,7 +25,7 @@ Reload skill discovery if needed, then describe your task in English or Chinese.
 | [domain-whois](skills/domain-whois/SKILL.md) | A registration record with missing fields and dates explained |
 | [domain-monitor](skills/domain-monitor/SKILL.md) | A comparison of snapshots, or a change to an existing account watchlist |
 | [domain-appraisal](skills/domain-appraisal/SKILL.md) | A naming-quality comparison, **not** a dollar valuation |
-| [ai-website-builder](skills/ai-website-builder/SKILL.md) | A business website brief, page structure and copy |
+| [ai-website-builder](skills/ai-website-builder/SKILL.md) | A local openable website preview from a business brief, 3 templates, optional Qname draft and publish |
 | [landing-page-builder](skills/landing-page-builder/SKILL.md) | One page with a single audience, action and testable message |
 | [portfolio-builder](skills/portfolio-builder/SKILL.md) | A curated project selection and evidence-based case studies |
 | [website-seo-audit](skills/website-seo-audit/SKILL.md) | Prioritized on-page fixes for authorized HTML, browser pages or a connected draft |
