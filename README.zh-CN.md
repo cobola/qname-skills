@@ -2,7 +2,7 @@
 
 [English](README.md) · [中英文示例](examples/README.md) · [域名生成器](https://qname.com/tools/domain-generator?utm_source=github&utm_campaign=finder) · [技能目录](https://qname.com/skills?utm_source=github) · [MCP 指南](https://qname.com/mcp?utm_source=github) · [MIT 许可](LICENSE)
 
-从起名、筛域名到写网站文案，十个技能都能用中文或英文交互。试着问：
+从起名、筛域名到写网站文案，再到 GEO 体检，十一个技能都能用中文或英文交互。试着问：
 
 > 给一个社区维修咖啡馆想 6 个简短的 .com 域名，挑出两个听一遍就容易拼对的，说明原因。只做本地分析，不联网。
 
@@ -33,6 +33,7 @@ cp -R skills/domain-finder .agents/skills/
 | [landing-page-builder](skills/landing-page-builder/SKILL.md) | 如何让一个页面围绕一个行动目标展开？ |
 | [portfolio-builder](skills/portfolio-builder/SKILL.md) | 哪些项目值得展示？如何说明自己的贡献与依据？ |
 | [website-seo-audit](skills/website-seo-audit/SKILL.md) | 对获准检查的 HTML、浏览器页面或站点草稿，先修什么、如何验收？ |
+| [website-geo-audit](skills/website-geo-audit/SKILL.md) | 网站能否被搜索引擎和 AI 搜索抓取、解析和引用？随附 Node.js CLI 按 65 条规则生成本地体检报告与修复清单。 |
 
 ## 可选的公共域名查询
 

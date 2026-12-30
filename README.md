@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](examples/README.md) · [Domain generator](https://qname.com/tools/domain-generator?utm_source=github&utm_campaign=finder) · [Skills catalogue](https://qname.com/skills?utm_source=github) · [MCP guide](https://qname.com/mcp?utm_source=github) · [MIT](LICENSE)
 
-Ten bilingual workflows for naming a product, reviewing a domain and drafting a website. Start with a prompt, not a credential. A name can be a great fit and still be taken; the skills keep the reasoning, registration record and availability check separate.
+Eleven bilingual workflows for naming a product, reviewing a domain, drafting a website and auditing GEO readiness. Start with a prompt, not a credential. A name can be a great fit and still be taken; the skills keep the reasoning, registration record and availability check separate.
 
 > I'm naming a repair café. Give me six short .com ideas, explain which two are easiest to spell, and don't send any names over the network.
 
@@ -29,6 +29,7 @@ Reload skill discovery if needed, then describe your task in English or Chinese.
 | [landing-page-builder](skills/landing-page-builder/SKILL.md) | One page with a single audience, action and testable message |
 | [portfolio-builder](skills/portfolio-builder/SKILL.md) | A curated project selection and evidence-based case studies |
 | [website-seo-audit](skills/website-seo-audit/SKILL.md) | Prioritized on-page fixes for authorized HTML, browser pages or a connected draft |
+| [website-geo-audit](skills/website-geo-audit/SKILL.md) | A reproducible read-only GEO/SEO audit with 65 rules, evidence, fix plan and optional llms.txt/FAQ, powered by the bundled dsh-geo CLI |
 
 ## Optional public domain tools
 
